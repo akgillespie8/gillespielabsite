@@ -1,10 +1,10 @@
-- title: "A semi-automated, parallelized, flexible spatial navigation task for rats"
+- title: "A parallelized, automated system for higher-throughput spatial navigation testing of rats"
   image: 6arm.jpg
-  description: "The lab's first preprint describes our new, 6-arm spatial navigation task setup which allows us to train 4 animals in parallel with a structured curriculum to better study the learning process. This apparatus allows us to use larger cohorts of animals and better capture the range of individual variability in the popuation."
-  authors: "**Saathoff V**, **O'Leary CI**, **Gillespie AK**"
+  description: "The lab's first publication describes our new, 6-arm spatial navigation task setup which allows us to train 4 animals in parallel with a structured curriculum to better study the learning process. This apparatus allows us to use larger cohorts of animals and better capture the range of individual variability in the popuation."
+  authors: "**Saathoff V**, **Quinn JA**, **Prince ZD**, **O'Leary CI**, **Gillespie AK**"
   link:
-    url: https://www.biorxiv.org/content/10.1101/2025.07.22.666070v1
-    display: bioRxiv (2025)
+    url: https://www.eneuro.org/content/13/8/ENEURO.0415-25.2026.long
+    display: eNeuro (2026)
   highlight: 1
 
 - title: "Closed-loop modulation of remote hippocampal representations with neurofeedback"
